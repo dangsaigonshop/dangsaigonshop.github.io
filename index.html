@@ -97,6 +97,10 @@
 
     .float { position: fixed; right: 14px; bottom: 16px; display: flex; flex-direction: column; gap: 10px; z-index: 60; }
     .float a { width: 52px; height: 52px; border-radius: 50%; color: #fff; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: .8rem; box-shadow: 0 4px 10px rgba(0,0,0,.3); }
+	
+	#about p {
+    white-space: pre-line;
+}
 
     /* ===== Chatbot Mickey ===== */
     .mk-toggle { position: fixed; left: 14px; bottom: 16px; z-index: 70; display: flex; align-items: center; gap: 8px;
@@ -148,7 +152,7 @@
   <div class="container nav">
     <a href="#home" class="brand">
       <img src="Logo.jpg" alt="Logo Đăng Sài Gòn" onerror="this.style.visibility='hidden'">
-      <span>DangSaiGonSHOP</span>
+      <span>DangSaiGon SHOP</span>
     </a>
     <div class="nav-right">
       <nav>
@@ -303,7 +307,7 @@
       hero_p: "Đăng Sài Gòn mang đến các loại trái cây, các loại hạt và các món ăn vặt khô chất lượng.",
       btn_view: "Xem sản phẩm", btn_order: "Liên hệ đặt hàng",
       about_h: "Về Đăng Sài Gòn", about_sub: "Cửa hàng thực phẩm tự nhiên",
-      about_p: "Đăng Sài Gòn - nơi đến của thức ăn mang sự tự nhiên, tốt cho sức khỏe mọi người. Chúng tôi chuyên cung cấp các loại trái cây, các loại hạt và các món ăn vặt khô, đóng gói cẩn thận, tiện lợi để bạn dùng hằng ngày hoặc làm quà tặng.",
+      about_p: "Khởi nguồn từ năm 2021,\n Đăng Sài Gòn được xây dựng từ đam mê và tâm huyết của một chàng trai trẻ với cửa hàng thực phẩm tự nhiên, đồ ăn vặt nhỏ. Chúng tôi chuyên cung cấp thực phẩm tự nhiên, các loại hạt dinh dưỡng và món ăn vặt khô được lựa chọn cẩn thận, đóng gói chỉn chu, tiện lợi cho nhu cầu hằng ngày hoặc làm quà tặng. \nVới phương châm “Chất lượng làm nền tảng – Uy tín tạo niềm tin”, \nĐăng Sài Gòn luôn trân trọng sự tin tưởng của mỗi khách hàng.",
       f1t: "Tự nhiên", f1d: "Ưu tiên nguyên liệu tự nhiên, gần gũi.",
       f2t: "Đóng gói gọn gàng", f2d: "Đóng gói tiện lợi, dễ bảo quản.",
       f3t: "Giao toàn quốc", f3d: "Ship toàn quốc với giá hợp lý.",
@@ -316,7 +320,7 @@
       promo2: "🤝 Khách tỉnh: Mua trên 5 ký tổng mỗi loại - FREE ship toàn Việt Nam.",
       promo3: "🚚 Ship toàn quốc với giá hợp lý.",
       contact_h: "Liên hệ đặt hàng", contact_sub: "Shop không có giỏ hàng online, quý khách vui lòng nhắn tin hoặc gọi trực tiếp",
-      addr_l: "Địa chỉ:", addr: "73/4 Ni Sư Huỳnh Liên, Phường 10, Quận Tân Bình, TP. Hồ Chí Minh",
+      addr_l: "Địa chỉ:", addr: "73 Ni Sư Huỳnh Liên, Phường 10, Quận Tân Bình, TP. Hồ Chí Minh",
       how: "Cách đặt hàng: chọn sản phẩm, nhắn cho shop số lượng và địa chỉ nhận, shop sẽ xác nhận và giao hàng.",
       call_now: "Gọi ngay:", zalo: "Nhắn Zalo", mess: "Nhắn Messenger", fanpage: "Xem Fanpage Facebook",
       foot1: "Thức ăn tự nhiên tốt cho sức khỏe.",
@@ -346,7 +350,7 @@
       promo2: "🤝 Other provinces: buy over 5 kg in total per product type - FREE shipping nationwide.",
       promo3: "🚚 Nationwide shipping at a fair price.",
       contact_h: "Contact to order", contact_sub: "There is no online cart. Please message or call us directly",
-      addr_l: "Address:", addr: "73/4 Ni Su Huynh Lien, Ward 10, Tan Binh District, Ho Chi Minh City, Vietnam",
+      addr_l: "Address:", addr: "73 Ni Su Huynh Lien, Ward 10, Tan Binh District, Ho Chi Minh City, Vietnam",
       how: "How to order: choose a product, message the shop your quantity and delivery address, and we will confirm and deliver.",
       call_now: "Call now:", zalo: "Message on Zalo", mess: "Message on Messenger", fanpage: "Visit our Facebook page",
       foot1: "Natural food, good for your health.",
@@ -360,27 +364,27 @@
   // ================= SẢN PHẨM (song ngữ) =================
   // Sửa giá/mô tả tại đây. keywords: từ khóa tìm kiếm cho Mickey (không dấu cũng được)
   const products = [
-    { category: "hat", image: "images/macca-trung.jpg",
+    { category: "hat", image: "sp/do_an_vat/macca-trung.jpg",
       name: { vi: "Hạt Macca size trung", en: "Macadamia nuts - medium size" },
-      price: { vi: "270.000đ/kg", en: "270,000 VND/kg" },
+      price: { vi: "2x0.000đ/kg(cháy hàng)", en: "2x0,000 VND/kg(out of stock)" },
       desc: { vi: "Hạt macca size trung, thơm béo, bổ dưỡng. Đóng hũ hoặc túi zip.", en: "Medium macadamia nuts, rich, creamy and nutritious. Packed in jars or zip bags." },
       keywords: "macca macadamia hat nut medium trung" },
-    { category: "hat", image: "images/macca-lon.jpg",
+    { category: "hat", image: "sp/do_an_vat/macca-lon.jpg",
       name: { vi: "Hạt Macca size lớn", en: "Macadamia nuts - large size" },
-      price: { vi: "320.000đ/kg", en: "320,000 VND/kg" },
+      price: { vi: "3x0.000đ/kg(cháy hàng)", en: "3x0,000 VND/kg(out of stock" },
       desc: { vi: "Hạt macca size lớn, vỏ đã nứt sẵn, dễ bóc, thích hợp làm quà tặng.", en: "Large macadamia nuts, pre-cracked shells, easy to open, great as gifts." },
       keywords: "macca macadamia hat nut large lon gift qua" },
-    { category: "anvat", image: "images/com-chay.jpg",
+    { category: "anvat", image: "sp/do_an_vat/com-chay.jpg",
       name: { vi: "Cơm cháy", en: "Crispy rice (Com chay)" },
       price: { vi: "Liên hệ", en: "Contact us" },
       desc: { vi: "Cơm cháy giòn rụm, đóng gói tiện lợi, ăn vặt cực ngon.", en: "Crunchy crispy rice, conveniently packed, a delicious snack." },
       keywords: "com chay crispy rice cracker snack" },
-    { category: "anvat", image: "images/banh-trang.jpg",
+    { category: "anvat", image: "sp/do_an_vat/banh-trang.png",
       name: { vi: "Bánh tráng", en: "Rice paper snacks (Banh trang)" },
       price: { vi: "Liên hệ", en: "Contact us" },
       desc: { vi: "Các loại bánh tráng ăn vặt đóng gói, đậm vị Sài Gòn.", en: "Packaged rice paper snacks with a true Saigon flavor." },
       keywords: "banh trang rice paper snack" },
-    { category: "anvat", image: "images/an-vat.jpg",
+    { category: "anvat", image: "sp/do_an_vat/do-an-vat-dong-goi.png",
       name: { vi: "Đồ ăn vặt đóng gói", en: "Packaged snacks" },
       price: { vi: "Liên hệ", en: "Contact us" },
       desc: { vi: "Nhiều món ăn vặt khô đóng gói sẵn, tiện mang theo và làm quà.", en: "A variety of dried snacks, ready-packed, easy to carry and give as gifts." },
